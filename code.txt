@@ -1,0 +1,13 @@
+Input *0
+Toggle *0
+Toggle *1
+Set *0 -48
+Set *1 +2
+None
+Copy +1 -1 |*0
+Set *1 -2
+Set *0 +48
+Toggle *0
+Output *0
+Copy +1 -1 |*1
+Halt
