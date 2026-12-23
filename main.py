@@ -65,7 +65,7 @@ while True:
 	elif instruction[0] == 'Output':
 		p = evaluate(instruction[1]); i = memoryIndex(p)
 		if not memory[i][0]: runtimeError('Absoluteness Error')
-		try: print(chr(memory[i][1]), end='', file=outputFile)
+		try: print(chr(memory[i][1]), end='')
 		except: runtimeError('Character Error')
 	elif instruction[0] == 'Move':
 		p = evaluate(instruction[1]); i = memoryIndex(p)
